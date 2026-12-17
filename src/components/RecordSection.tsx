@@ -5,6 +5,12 @@ import { Briefcase, GraduationCap, Award, Calendar, CheckCircle2, ArrowUpRight }
 
 const CERTIFICATIONS = [
   {
+    title: 'AI Mastery Program (4-Month Agentic & Production AI)',
+    platform: 'Frontlines EduTech',
+    date: 'Sep – Dec 2026',
+    url: 'https://drive.google.com/file/d/1NEtpPIMOcMNI6OzozGtkHxa2hFgqtYgg/view?usp=sharing',
+  },
+  {
     title: 'NVIDIA: Prompt Engineering and Data Analysis',
     platform: 'Coursera',
     date: 'May 20, 2026',

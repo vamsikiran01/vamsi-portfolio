@@ -63,7 +63,7 @@ export const Hero: React.FC = () => {
             data-build="type"
             className="text-xs sm:text-sm text-zinc-300 font-sans leading-relaxed max-w-md"
           >
-            AI/ML graduate (B.Tech AIML, 2026) focused on generative and agentic AI. Built an LLM-powered mental health journal analysis app with Gemini Flash structured function calling, a Supabase backend, and client-side NLP. Skilled in Python, prompt engineering, NLP, RAG, LangChain, and LangGraph; built a no-code RAG agent with n8n and Supabase.
+            AI/ML graduate (B.Tech AIML, 2026) focused on generative and agentic AI. Built CompliancePulse, a multi-tenant enterprise RAG platform on FastAPI and stateful LangGraph workflows with human-approval gates, alongside a no-code n8n RAG agent and an LLM-powered mental health journal analysis app.
           </p>
 
           {/* Actions: View Work Button & Resume */}
@@ -162,7 +162,7 @@ export const Hero: React.FC = () => {
           >
             <div className="flex items-center justify-between pb-1">
               <span className="font-anton text-3xl sm:text-4xl text-white group-hover:text-[#ff3b2f] transition-colors">
-                5
+                6
               </span>
               <Award className="w-5 h-5 text-zinc-300 group-hover:text-[#ff3b2f] transition-colors" />
             </div>
@@ -170,7 +170,7 @@ export const Hero: React.FC = () => {
               Industry Certifications
             </div>
             <div className="text-[11px] text-zinc-300 mt-1 font-sans">
-              NVIDIA Prompt Engineering, GenAI, Python Basics, Web Dev &amp; Databases
+              AI Mastery Program (Frontlines EduTech), NVIDIA Prompt Engineering, GenAI, Python, Web Dev &amp; Databases
             </div>
           </div>
 

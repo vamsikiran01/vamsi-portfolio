@@ -6,6 +6,7 @@ import { Layers } from 'lucide-react';
 const STACK_ITEMS = [
   // Languages
   { name: 'Python', category: 'Language' },
+  { name: 'TypeScript', category: 'Language' },
   { name: 'SQL', category: 'Language' },
   { name: 'HTML5', category: 'Language' },
   { name: 'CSS3', category: 'Language' },
@@ -43,6 +44,7 @@ const STACK_ITEMS = [
   { name: 'Seaborn', category: 'Visualization' },
 
   // Web & Backend
+  { name: 'FastAPI', category: 'Backend' },
   { name: 'Django', category: 'Backend' },
   { name: 'Supabase (pgvector)', category: 'Backend' },
   { name: 'SQLite', category: 'Database' },
@@ -50,6 +52,8 @@ const STACK_ITEMS = [
 
   // Dev Tools
   { name: 'Git', category: 'Dev Tools' },
+  { name: 'GitHub Actions', category: 'CI / Eval' },
+  { name: 'Pytest', category: 'Testing' },
   { name: 'VS Code', category: 'Dev Tools' },
   { name: 'Google Colab', category: 'Dev Tools' },
 ];
